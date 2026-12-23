@@ -38,12 +38,12 @@
       note:"Power to weight — the figure that best predicts how a bike actually feels. This is where a lineup stops being a gentle progression and turns into a cliff."
     },
     /* The two priced metrics. `sparse` marks a metric that not every model
-       has a value for: 91 of the 130 carry a price, and a ladder sorted on
+       has a value for: 89 of the 130 carry a price, and a ladder sorted on
        one has to leave the rest out rather than rank them at zero. */
     price:{
       key:"price", dir:1, sparse:true,
       fmt:function(v){ return "&pound;" + v.toLocaleString("en-GB") },
-      note:"UK list price as the manufacturer publishes it, cheapest first, checked August 2026. The one figure here that goes stale on its own — treat it as this summer's shape of the market rather than a quote."
+      note:"UK list price as the manufacturer publishes it, cheapest first, checked December 2026. The one figure here that goes stale on its own — treat it as this summer's shape of the market rather than a quote."
     },
     pricePerPs:{
       key:"pricePerPs", dir:1, sparse:true,

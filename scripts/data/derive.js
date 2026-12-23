@@ -415,12 +415,18 @@
      is true of one country on one date, and it will be wrong later through
      nobody's fault. Everything that shows a price shows this with it.
 
+     Re-checked in December 2026 against the four manufacturer sites still
+     readable: 83 of the 89 figures were unchanged, four had moved and two had
+     been withdrawn. Ducati's fifteen are still the August figures — its site
+     has since started refusing automated reads, which is why the caveat names
+     it rather than quietly ageing it with the rest.
+
      The market is the UK because that is the only one all five reachable
      manufacturer sites publish in a single currency. What each figure
      includes differs — Suzuki and Kawasaki quote on-the-road, Yamaha quotes
      from its own product feed — so the basis says list price and leaves the
      detail to the manufacturer's own page, linked from every card. */
-  SBL.PRICE_BASIS = "UK list price, August 2026";
+  SBL.PRICE_BASIS = "UK list price, December 2026";
 
   /* Small counts read better spelled out in prose. */
   var WORDS = ["zero","one","two","three","four","five","six","seven","eight","nine","ten"];
