@@ -152,7 +152,7 @@
        kw    rated output as the manufacturer publishes it. The licence
              limits are written in kW; this site's power column is in PS, and
              converting a rounded PS figure back costs enough precision to
-             move a bike across a limit. 93 of the 130 have a published kW.
+             move a bike across a limit. 93 of the 136 have a published kW.
        a2    "kit"     the manufacturer restricts this machine itself
              "version" a separate reduced-power model is sold
              absent    no A2 machine is offered

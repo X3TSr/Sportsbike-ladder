@@ -38,7 +38,7 @@
       note:"Power to weight — the figure that best predicts how a bike actually feels. This is where a lineup stops being a gentle progression and turns into a cliff."
     },
     /* The two priced metrics. `sparse` marks a metric that not every model
-       has a value for: 89 of the 130 carry a price, and a ladder sorted on
+       has a value for: 94 of the 136 carry a price, and a ladder sorted on
        one has to leave the rest out rather than rank them at zero. */
     price:{
       key:"price", dir:1, sparse:true,
@@ -53,7 +53,7 @@
   };
 
   /* Whether a bike has a figure for a metric at all. Only sparse metrics can
-     answer no; everything else is published for all 130. */
+     answer no; everything else is published for all 136. */
   SBL.hasMetric = function(bike, metricId){
     return !SBL.METRICS[metricId].sparse || bike[SBL.METRICS[metricId].key] !== undefined;
   };
