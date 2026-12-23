@@ -60,11 +60,13 @@ The compare view gains a **maximum price** slider alongside the seat one, `max=`
 Two ways a machine fails a budget, counted apart because they are different answers: *too
 expensive* is a fact about the bike, *no published price* is a gap in this site. A budget
 cannot include a machine whose price is unknown — there is no way to say it fits — so the
-39 unpriced models drop out whenever one is set, and the note says so.
+41 unpriced models drop out whenever one is set, and the note says so.
 
-**The track stops at the 95th percentile**, `SBL.PRICE_CAP`, currently £26,000. Half the
-catalogue is under £10,000 and four machines reach £135,000, so a linear slider across the
-whole range would bury ninety per cent of it in the first fifth of the travel. Its last
+**The track stops at the 95th percentile**, `SBL.PRICE_CAP`, currently £25,000 — it moved
+when the H2R's £52,000 left the set, which is the point of computing it rather than
+writing it down. Half the catalogue is under £10,000 and four machines still reach
+£135,000, so a linear slider across the whole range would bury ninety per cent of it in
+the first fifth of the travel. Its last
 position means *no limit* rather than that figure, which is how the four above it stay
 reachable — nobody expresses a £50,000 budget by dragging a slider, they simply do not set
 one.
@@ -492,7 +494,7 @@ line and push it straight past the viewport.
 
 ### Prices
 
-**UK list prices, checked August 2026**, read off each manufacturer's own UK site. Both
+**UK list prices, re-checked December 2026**, read off each manufacturer's own UK site. Both
 ladders gain two metrics for them — `price` and `pricePerPs`, both cheapest first — and
 every card and both spec tables carry the figure.
 
@@ -521,14 +523,38 @@ What each figure includes differs by manufacturer — Suzuki and Kawasaki quote 
 Yamaha quotes from its own product feed — so the basis says *list price* and leaves the
 detail to the manufacturer's page, which every card links to anyway.
 
-#### Coverage: 91 of 130
+#### Re-checking them
+
+Prices were gathered in August 2026 and re-checked in December. **83 of the 89 were
+unchanged**, which is the useful finding: list prices move far less over four months than
+the staleness warning implies, and the two that moved did so because a cheaper variant
+left the range rather than because the bike got dearer.
+
+| | |
+| --- | --- |
+| Honda CB750 Hornet | £7,449 → £7,549 |
+| Honda XL750 Transalp | £9,899 → £9,999 |
+| Kawasaki ZX-10R | £15,999 → £16,199 |
+| Kawasaki Z900 | £9,199 → £9,449 |
+| Honda CMX500 Rebel | withdrawn — Honda publishes no price for it now |
+| Kawasaki Ninja H2R | withdrawn — Kawasaki publishes no price for it now |
+
+Six Yamahas (MT-03, MT-125, MT-09, Tracer 9, Ténéré 700, XSR900) have rolled to the 2027
+model year with no UK price published yet. Their stored figure is the last published one,
+for the 2026 machine it supersedes.
+
+Ducati could not be re-checked at all: its site now refuses automated reads, so those
+fifteen are still August figures and the caveat card says so rather than ageing them
+quietly with the rest.
+
+#### Coverage: 89 of 130
 
 | brand | priced | why not |
 | --- | --- | --- |
 | Yamaha | 18/18 | |
-| Honda | 22/22 | |
-| Ducati | 15/15 | |
-| Kawasaki | 21/25 | the W800, Meguro S1 and Ninja H2 are not in the UK range |
+| Ducati | 15/15 | August figures — the site now refuses automated reads |
+| Honda | 21/22 | the CMX500 Rebel's price has been withdrawn |
+| Kawasaki | 20/25 | the H2R's price withdrawn; the W800, Meguro S1 and Ninja H2 are not in the UK range |
 | Suzuki | 15/18 | the SV650, SV650X and V-Strom 650 are not in the UK range |
 | BMW | 0/23 | prices render in a configurator, not in the page |
 | Aprilia | 0/9 | the site cannot be read at all — same reason its specs are unverified |
@@ -538,7 +564,7 @@ so a ladder sorted on either **drops them and says how many it dropped** rather 
 ranking them as free:
 
 ```
-91 of 130 models shown · 39 without a published price
+89 of 130 models shown · 41 without a published price
 ```
 
 That is what `sparse` marks on a metric, and what `SBL.withMetric()` does with it. It is

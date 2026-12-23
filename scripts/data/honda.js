@@ -34,7 +34,7 @@ bikes:[
  x:"E-Clutch version available",
  r:"<b>A four-cylinder naked, which is now a rarity at this size.</b> The CBR650R's engine with upright bars, a round LED headlight and neo-retro café styling.",
  v:"Smooth and revvy where its twin-cylinder rivals are torquey. <span>Slower than a CB750 Hornet in the real world</span>, and considerably nicer to listen to."},
-{n:"CB750 Hornet",cat:"naked",e:"755cc parallel-twin",es:"755 twin",p:92,kw:67.5,t:75,w:192,a:3.3,ts:220,s:795,price:7449,tyreF:"120/70 ZR17 58W",tyreR:"160/60 ZR17 69W",a2:"kit",src:"https://www.honda.co.uk/motorcycles/range/street/hornet/specifications-and-price.html",est:"a,ts",
+{n:"CB750 Hornet",cat:"naked",e:"755cc parallel-twin",es:"755 twin",p:92,kw:67.5,t:75,w:192,a:3.3,ts:220,s:795,price:7549,tyreF:"120/70 ZR17 58W",tyreR:"160/60 ZR17 69W",a2:"kit",src:"https://www.honda.co.uk/motorcycles/range/street/hornet/specifications-and-price.html",est:"a,ts",
  x:"E-Clutch added for 2026, with throttle-by-wire for smoother shifts, at 4 kg over the standard bike",
  r:"<b>The one that undercut the whole class.</b> A 755cc 270° twin making 92 PS in a 192 kg bike, priced below the MT-09 and the Z900, with a 795 mm seat and three ride modes.",
  v:"The best power-to-price ratio in this comparison. <span>Lighter than an MT-09 and far cheaper than either Japanese four</span> — the value benchmark for middleweight nakeds."},
@@ -62,7 +62,7 @@ bikes:[
  x:"UK listings are now E-Clutch only, which puts back the weight the 2024 restyle took out",
  r:"<b>The CB500X, renamed and lightened.</b> The 471cc twin in a long-travel chassis with a 19-inch front wheel, a 830 mm seat and a 17.5-litre tank.",
  v:"The A2 adventure default. <span>More useful than the CBR500R for almost everything most people actually do</span>, and only marginally slower."},
-{n:"XL750 Transalp",cat:"adventure",e:"755cc parallel-twin",es:"755 twin",p:92,kw:67.5,t:75,w:210,a:3.8,ts:200,s:850,price:9899,tyreF:"90/90-21 54H",tyreR:"150/70 R18 70H",a2:"kit",src:"https://www.honda.co.uk/motorcycles/range/adventure/xl750_transalp/specifications-and-price.html",est:"a,ts",
+{n:"XL750 Transalp",cat:"adventure",e:"755cc parallel-twin",es:"755 twin",p:92,kw:67.5,t:75,w:210,a:3.8,ts:200,s:850,price:9999,tyreF:"90/90-21 54H",tyreR:"150/70 R18 70H",a2:"kit",src:"https://www.honda.co.uk/motorcycles/range/adventure/xl750_transalp/specifications-and-price.html",est:"a,ts",
  x:"E-Clutch added for 2026, at 216 kg against the standard bike's 210",
  r:"<b>A revived name on the CB750 Hornet's engine.</b> A 21-inch front wheel, 200 mm of front travel, five ride modes and a 16.9-litre tank, at 210 kg wet.",
  v:"Genuinely capable off tarmac in a way the Versys 650 is not. <span>The middleweight adventure bike to beat on value</span>, and 18 kg heavier than the naked it shares an engine with."},
@@ -76,7 +76,7 @@ bikes:[
  v:"The most off-road-capable big bike in this comparison. <span>Heavier than a Ténéré 700 but far better equipped</span>, and the DCT is genuinely good in technical going."},
 
 /* ---------------- CRUISER ---------------- */
-{n:"CMX500 Rebel",cat:"cruiser",e:"471cc parallel-twin",es:"471 twin",p:46,kw:34,t:43.3,w:191,a:5.4,ts:165,s:690,price:5799,tyreF:"130/90-16 67H",tyreR:"150/80-16 71H",src:"https://www.honda.co.uk/motorcycles/range/street/cmx500-rebel/specifications-and-price.html",est:"a,ts",
+{n:"CMX500 Rebel",cat:"cruiser",e:"471cc parallel-twin",es:"471 twin",p:46,kw:34,t:43.3,w:191,a:5.4,ts:165,s:690,tyreF:"130/90-16 67H",tyreR:"150/80-16 71H",src:"https://www.honda.co.uk/motorcycles/range/street/cmx500-rebel/specifications-and-price.html",est:"a,ts",
  x:"Rebel 500 S Edition adds a headlight cowl, fork gaiters and a brown seat",
  r:"<b>The lowest seat Honda sells, at 690 mm.</b> The 471cc twin in a blacked-out bobber chassis with fat tyres, a solo seat and deliberately minimal bodywork.",
  v:"A2-legal, easy to reach the floor on, and popular for exactly those reasons. <span>The best-selling small cruiser in Europe</span>, and the entry point to the category."},
