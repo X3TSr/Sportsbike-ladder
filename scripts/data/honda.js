@@ -8,6 +8,9 @@ bikes:[
  x:"Now sold in the UK only with E-Clutch, which accounts for a couple of kilos",
  r:"<b>The A2 workhorse.</b> Built around the same platform as the CB500 range, with Showa SFF-BP forks and a riding position that leans sporty without committing to it.",
  v:"Unexciting on paper and completely dependable in practice. <span>The bike you recommend to someone who wants no surprises.</span>"},
+{n:"CBR500R Four",cat:"sport",e:"502cc inline-four",es:"502 I4",p:72,kw:53,t:47.4,w:189,a:3.8,ts:225,s:780,price:6999,tyreF:"120/70 ZR17",tyreR:"160/60 ZR17",a2:"kit",src:"https://www.honda.co.uk/motorcycles/range/super-sport/cbr500r-four/specifications.html",est:"a,ts",
+ r:"<b>A four-cylinder 500, which nobody expected to see again.</b> 502cc spinning to 11,000 rpm for 53 kW, in a 189 kg chassis on a 780 mm seat, with a restriction available for an A2 licence.",
+ v:"£100 more than the twin-cylinder CBR500R beside it and 24 PS up. <span>The cheapest inline-four on this page</span>, and the first new one in the class for a generation."},
 {n:"CBR650R",cat:"sport",e:"649cc inline-four",es:"649 I4",p:95,kw:70,t:63,w:211,a:3.8,ts:235,s:810,price:8799,tyreF:"120/70 ZR17",tyreR:"180/55 ZR17",a2:"kit",src:"https://www.honda.co.uk/motorcycles/range/super-sport/cbr650r/specifications-and-prices.html",est:"a,ts",
  x:"E-Clutch version removes the clutch lever without making it an automatic, and is now the only one Honda UK lists",
  r:"<b>An inline-four at middleweight money.</b> Available with Honda's E-Clutch, which handles the clutch electronically while leaving the gear lever and the gearbox exactly as they were.",
@@ -75,6 +78,10 @@ bikes:[
  r:"<b>The Dakar name, applied seriously.</b> A 21-inch front wheel, 230 mm of travel, a six-axis IMU, seven levels of traction control and an optional dual-clutch automatic gearbox.",
  v:"The most off-road-capable big bike in this comparison. <span>Heavier than a Ténéré 700 but far better equipped</span>, and the DCT is genuinely good in technical going."},
 
+{n:"CRF1150L Africa Twin",cat:"adventure",e:"1131cc parallel-twin",es:"1131 twin",p:119,kw:87.5,t:119,w:228,a:3.5,ts:205,s:890,sLow:870,tyreF:"90/90-21 54H",tyreR:"150/70 R18 70H",src:"https://www.honda.co.uk/motorcycles/range/adventure/crf1150l-africa-twin/specifications.html",est:"a,ts",
+ x:"Seat adjusts between 890 and 870 mm; sold alongside the 1084cc CRF1100L rather than replacing it",
+ r:"<b>The Africa Twin grown to 1,131cc.</b> 87.5 kW and 119 Nm, 228 kg wet, on a seat adjustable through 20 mm and a 21-inch front wheel.",
+ v:"17 PS up on the CRF1100L it sits beside, and 3 kg lighter. <span>Honda has not published a UK price for it yet</span>, so this card carries none."},
 /* ---------------- CRUISER ---------------- */
 {n:"CMX500 Rebel",cat:"cruiser",e:"471cc parallel-twin",es:"471 twin",p:46,kw:34,t:43.3,w:191,a:5.4,ts:165,s:690,tyreF:"130/90-16 67H",tyreR:"150/80-16 71H",src:"https://www.honda.co.uk/motorcycles/range/street/cmx500-rebel/specifications-and-price.html",est:"a,ts",
  x:"Rebel 500 S Edition adds a headlight cowl, fork gaiters and a brown seat",

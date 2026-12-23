@@ -1,7 +1,7 @@
 /* ==========================================================================
    SEARCH — type a model name from anywhere.
 
-   130 models across seven brands, and until now the only route to a specific
+   136 models across seven brands, and until now the only route to a specific
    bike was knowing which brand sold it. This is the shortcut: one field in
    each of the three headers, matching model name, engine label and brand.
 

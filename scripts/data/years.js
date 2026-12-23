@@ -17,11 +17,11 @@
 
    Coverage is deliberately uneven and that is visible in the UI:
 
-   - `from` is set for all 130 models. These are launch/redesign years for the
+   - `from` is set for all 136 models. These are launch/redesign years for the
      generation currently on sale and are good to about ±1 year; a mid-cycle
      colour change is not treated as a new generation.
    - `gens` exists only where the previous generation's specs are actually
-     known. That is 49 of the 130. Every other model shows its current spec
+     known. That is 51 of the 136. Every other model shows its current spec
      for every year it was on sale, because inventing seven years of numbers
      for 130 bikes would make the whole spec sheet untrustworthy.
 
@@ -33,7 +33,7 @@
    ========================================================================== */
 
 SBL.YEAR_MIN = 2020;
-SBL.YEAR_MAX = 2026;
+SBL.YEAR_MAX = 2027;
 
 SBL.YEARS = {
 
@@ -96,14 +96,18 @@ SBL.YEARS = {
 "kawasaki|Z650":{from:2020},
 "kawasaki|Z900":{from:2025,
  gens:[{from:2020,to:2024,p:125,t:98.6,w:212,s:800,why:"Pre-Euro 5+ Z900. The 2025 update revised the electronics and bodywork."}]},
+"kawasaki|Z1100":{from:2026},
 "kawasaki|Z H2":{from:2020},
 "kawasaki|Ninja 1100SX":{from:2025,
  gens:[{from:2020,to:2024,n:"Ninja 1000SX",e:"1043cc inline-four",es:"1043 I4",p:142,t:111,w:235,a:3.1,ts:250,s:835,why:"Sold as the Ninja 1000SX. The 2025 model bored out to 1099cc, trading 6 PS for more midrange."}]},
 "kawasaki|Ninja H2 SX":{from:2022},
 "kawasaki|Versys-X 300":{from:2017,to:2020},
 "kawasaki|Versys 650":{from:2022},
+"kawasaki|KLE650":{from:2027},
+"kawasaki|KLE500":{from:2026},
 "kawasaki|Versys 1100":{from:2025,
  gens:[{from:2019,to:2024,n:"Versys 1000",e:"1043cc inline-four",es:"1043 I4",p:120,t:102,w:255,a:3.8,ts:220,s:840,why:"Sold as the Versys 1000 before the 2025 capacity increase to 1099cc."}]},
+"kawasaki|Versys 900":{from:2027},
 "kawasaki|Eliminator 500":{from:2024},
 "kawasaki|Vulcan S":{from:2015},
 "kawasaki|W230":{from:2025},
@@ -115,6 +119,7 @@ SBL.YEARS = {
 
 /* ---------------- Honda ---------------- */
 "honda|CBR500R":{from:2022},
+"honda|CBR500R Four":{from:2027},
 "honda|CBR650R":{from:2024,
  gens:[{from:2019,to:2023,p:95,t:64,w:207,why:"Pre-E-Clutch CBR650R. The 2024 update added the optional automated clutch and new bodywork."}]},
 "honda|CBR600RR":{from:2021},
@@ -137,6 +142,7 @@ SBL.YEARS = {
 "honda|NC750X":{from:2021},
 "honda|CRF1100L Africa Twin":{from:2024,
  gens:[{from:2020,to:2023,t:105,w:226,why:"First 1100 Africa Twin. The 2024 update added torque, a lighter subframe and revised electronics."}]},
+"honda|CRF1150L Africa Twin":{from:2027},
 "honda|CMX500 Rebel":{from:2020},
 "honda|CMX1100 Rebel":{from:2021},
 "honda|CB1000F":{from:2026},
@@ -219,11 +225,11 @@ SBL.YEARS = {
 "bmw|M 1000 R":{from:2023},
 "bmw|F 900 XR":{from:2020},
 "bmw|R 1300 RS":{from:2026,
- gens:[{from:2020,to:2025,n:"R 1250 RS",e:"1254cc boxer twin",es:"1254 boxer",p:136,t:143,w:243,a:3.4,ts:220,s:820,why:"Sold as the R 1250 RS on the ShiftCam 1250 boxer, replaced by the 1300 for 2026."}]},
+ gens:[{from:2020,to:2025,n:"R 1250 RS",e:"1254cc boxer twin",es:"1254 boxer",p:136,t:143,w:243,a:3.4,ts:220,s:820,why:"Sold as the R 1250 RS on the ShiftCam 1250 boxer, replaced by the 1360 for 2026."}]},
 "bmw|S 1000 XR":{from:2020},
 "bmw|M 1000 XR":{from:2024},
 "bmw|R 1300 RT":{from:2026,
- gens:[{from:2021,to:2025,n:"R 1250 RT",e:"1254cc boxer twin",es:"1254 boxer",p:136,t:143,w:279,a:3.8,ts:200,s:805,why:"Sold as the R 1250 RT, replaced by the 1300 for 2026."}]},
+ gens:[{from:2021,to:2025,n:"R 1250 RT",e:"1254cc boxer twin",es:"1254 boxer",p:136,t:143,w:279,a:3.8,ts:200,s:805,why:"Sold as the R 1250 RT, replaced by the 1360 for 2026."}]},
 "bmw|K 1600 GT":{from:2022},
 "bmw|G 310 GS":{from:2021,to:2025},
 "bmw|F 450 GS":{from:2026},

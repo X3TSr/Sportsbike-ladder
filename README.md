@@ -5,7 +5,7 @@ the top, and a set of compromises in between. This is an interactive look at how
 seven manufacturers space their rungs — and which ones a given European licence
 actually reaches.
 
-Seven manufacturers, 130 model lines, six categories, model years 2020–2026.
+Seven manufacturers, 136 model lines, six categories, model years 2020–2027.
 
 ## Using it
 
@@ -19,7 +19,7 @@ Four views:
 | --- | --- |
 | **Picker** | Category chips first, then the seven lineups. Each brand tile summarises whichever category is selected. |
 | **Brand** | One manufacturer, filterable by category and year, with a re-sortable ladder, a card per model and a full spec table. |
-| **Compare** | All 130 models on one ladder, coloured by brand, with per-model checkboxes plus year, category, licence and seat-height filters. |
+| **Compare** | All 136 models on one ladder, coloured by brand, with per-model checkboxes plus year, category, licence and seat-height filters. |
 | **Head to head** | Two machines, every figure paired, with the gap between them worked out. Across brands and across generations. |
 
 Both ladders sort by power, 0–100 km/h, top speed, weight, power-to-weight, price or
@@ -38,7 +38,7 @@ LICENCE       [Any] [A1] [A2] [Full (A)]
 SEAT HEIGHT   ────●───────  810 mm
 BUDGET        ──●─────────  £8,000
 
-24 of 130 match, and 11 more are unknown — no price is published
+24 of 136 match, and 11 more are unknown — no price is published
 for them, so a budget cannot include them.
 
 [ SHOW THEM ON THE LADDER → ]
@@ -60,7 +60,7 @@ The compare view gains a **maximum price** slider alongside the seat one, `max=`
 Two ways a machine fails a budget, counted apart because they are different answers: *too
 expensive* is a fact about the bike, *no published price* is a gap in this site. A budget
 cannot include a machine whose price is unknown — there is no way to say it fits — so the
-41 unpriced models drop out whenever one is set, and the note says so.
+42 unpriced models drop out whenever one is set, and the note says so.
 
 **The track stops at the 95th percentile**, `SBL.PRICE_CAP`, currently £25,000 — it moved
 when the H2R's £52,000 left the set, which is the point of computing it rather than
@@ -152,7 +152,7 @@ current ones. A card showing archived specs is badged with the year and carries 
 note on what changed.
 
 **Coverage is deliberately uneven, and the UI says so.** Launch years are set for all
-130 models, but prior-generation *specs* exist for 49 of them — the ones where the
+136 models, but prior-generation *specs* exist for 51 of them — the ones where the
 figures are actually known, like the 955cc Panigale V2, the Ninja 400 before it became
 the 500, and the R 1250 GS. Every other model shows its current figures for each year
 it was on sale. The line under the year chips always reports both numbers, so a bike
@@ -179,7 +179,7 @@ rows: 142 kg in 2020, 144 kg from 2021, the seat down to 820 mm in 2023, and 141
 from 2025. The single row was a gap in this project's data, not a fact about the
 motorcycle — which is exactly what a missing archive entry always means.
 
-Sorting all 130 at once is mostly a novelty — a Gold Wing and a Panigale V4 R share
+Sorting all 136 at once is mostly a novelty — a Gold Wing and a Panigale V4 R share
 a ladder because they are both motorcycles, not because the comparison means
 anything. The category filter is where the useful comparisons live.
 
@@ -187,7 +187,7 @@ anything. The category filter is where the useful comparisons live.
 
 Photos are convention over configuration — drop a file at `images/<brand>/<id>.jpg`
 and it appears on that model's card. Nothing else to change. `images/MANIFEST.txt`
-lists the expected path for all 130 models, and `images/README.md` covers formats,
+lists the expected path for all 136 models, and `images/README.md` covers formats,
 licensing and sources.
 
 **The folder ships empty.** Official press photos could not be fetched (the build
@@ -356,7 +356,7 @@ Everything else — picker tile, category chips and their counts, brand page, co
 column, spec tables, search index, image folder convention — derives from the registry.
 
 Counts in the page copy are written from the data at runtime via `[data-count]`, so
-prose like "seven manufacturers" and "130 models" updates itself.
+prose like "seven manufacturers" and "136 models" updates itself.
 
 Pick the accent colour for **distinguishability**, not just brand fidelity: bars in the
 compare ladder are colour-coded, and the existing palette's closest pair sits at about
@@ -547,14 +547,14 @@ Ducati could not be re-checked at all: its site now refuses automated reads, so 
 fifteen are still August figures and the caveat card says so rather than ageing them
 quietly with the rest.
 
-#### Coverage: 89 of 130
+#### Coverage: 94 of 136
 
 | brand | priced | why not |
 | --- | --- | --- |
 | Yamaha | 18/18 | |
 | Ducati | 15/15 | August figures — the site now refuses automated reads |
-| Honda | 21/22 | the CMX500 Rebel's price has been withdrawn |
-| Kawasaki | 20/25 | the H2R's price withdrawn; the W800, Meguro S1 and Ninja H2 are not in the UK range |
+| Honda | 22/24 | the CMX500 Rebel's price has been withdrawn; Honda publishes none for the CRF1150L yet |
+| Kawasaki | 24/29 | the H2R's price withdrawn; the W800, Meguro S1 and Ninja H2 are not in the UK range |
 | Suzuki | 15/18 | the SV650, SV650X and V-Strom 650 are not in the UK range |
 | BMW | 0/23 | prices render in a configurator, not in the page |
 | Aprilia | 0/9 | the site cannot be read at all — same reason its specs are unverified |
@@ -564,7 +564,7 @@ so a ladder sorted on either **drops them and says how many it dropped** rather 
 ranking them as free:
 
 ```
-89 of 130 models shown · 41 without a published price
+94 of 136 models shown · 42 without a published price
 ```
 
 That is what `sparse` marks on a metric, and what `SBL.withMetric()` does with it. It is
@@ -628,7 +628,7 @@ at the top of its travel it means *no limit*, not 905 mm.
 It filters **what is drawn, not what is ticked**, so it stacks with the year, category and
 licence filters rather than overwriting the selection the way the quick-select buttons do.
 It runs after the year resolves, so a generation is measured on its own seat. The count
-line reports what it removed: `54 of 130 models shown · 76 over 810 mm hidden`.
+line reports what it removed: `54 of 136 models shown · 76 over 810 mm hidden`.
 
 **The caveat is not boilerplate**, and it appears whenever a limit is set — which is
 exactly when someone is about to rule a bike out on 10 mm. Seat height is a proxy for
@@ -687,7 +687,7 @@ a2:"version"     // a separate reduced-power model is sold instead
 **`kw` exists because the limits are written in kW and the power column is in PS.** Half a
 PS is 0.37 kW, which is enough to move a bike across a limit: converting the Honda NX500's
 published `48 PS` back gives 35.3 kW and fails a machine Honda sells as 35.0 kW. Eight
-bikes flipped on that rounding alone. 93 of the 130 now carry a published kW, taken from
+bikes flipped on that rounding alone. 98 of the 136 now carry a published kW, taken from
 the same manufacturer pages their `src` already cites; Suzuki and Aprilia publish PS only,
 which is most of the rest.
 

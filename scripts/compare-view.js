@@ -215,7 +215,7 @@
     }
     renderPrice(tooDear, unpriced);
 
-    /* Price is published for 89 of the 130, so a ladder sorted on it holds
+    /* Price is published for 94 of the 136, so a ladder sorted on it holds
        fewer rows than one sorted on power. Said in the count line rather
        than left to look like the selection lost some bikes. */
     var noFigure = list.length;
